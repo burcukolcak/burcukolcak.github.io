@@ -1,0 +1,1181 @@
+@charset "UTF-8";
+/* ==========================================================================
+   CUSTOM — layered on top of Minimal Mistakes / academicpages
+   Compiled to assets/css/site.css and loaded from _includes/head/custom.html,
+   so it does not depend on the theme's Sass build.
+   ========================================================================== */
+:root {
+  --ink: #131313;
+  --ink-soft: #2e2e2e;
+  --muted: #8d8d8d;
+  --rule: #e8e8e8;
+  --rule-soft: #f2f2f2;
+  --accent: #131313;
+  --accent-dk: #000000;
+  --paper: #ffffff;
+  --measure: 46rem;
+}
+
+/* --------------------------------------------------------------------------
+   Base
+   -------------------------------------------------------------------------- */
+html {
+  font-size: 17px;
+}
+
+@media (min-width: 64em) {
+  html {
+    font-size: 18px;
+  }
+}
+body {
+  font-family: -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  color: var(--ink);
+  background-color: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.page__title {
+  font-family: -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+}
+
+/* --------------------------------------------------------------------------
+   Masthead + navigation
+   -------------------------------------------------------------------------- */
+.masthead {
+  border-bottom: 1px solid var(--rule);
+  background-color: var(--paper);
+}
+
+.masthead__inner-wrap {
+  max-width: 62rem;
+  padding-top: 1.15em;
+  padding-bottom: 1.15em;
+  font-family: -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+}
+
+.greedy-nav {
+  background: transparent;
+}
+
+.greedy-nav a {
+  font-family: -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+  font-size: 0.95em;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--muted);
+  border-bottom: 1.5px solid transparent;
+  padding-bottom: 2px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.greedy-nav a:hover {
+  color: var(--ink);
+}
+
+.greedy-nav .visible-links a:before {
+  display: none;
+}
+
+.greedy-nav .visible-links li a.active,
+.greedy-nav .visible-links li a[aria-current=page] {
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+}
+
+/* --------------------------------------------------------------------------
+   Page shell
+   -------------------------------------------------------------------------- */
+#main {
+  max-width: 62rem;
+  margin-top: 2.5em;
+}
+
+/* The theme floats .page into the right 10 of 12 columns to leave room for a
+   sidebar. There is no sidebar (author_profile: false), so that just pushes
+   every page off-centre. Reclaim the full width. */
+.page {
+  float: none;
+  width: 100%;
+  clear: both;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.page .page__inner-wrap,
+.page .page__content {
+  float: none;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.page__content {
+  font-size: 1em;
+  line-height: 1.62;
+}
+
+.page__content p,
+.page__content li {
+  max-width: var(--measure);
+  color: var(--ink-soft);
+}
+
+.page__content p {
+  margin: 0 0 1.15em;
+}
+
+.page__content a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(143, 45, 33, 0.3);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.page__content a:hover {
+  color: var(--accent-dk);
+  border-bottom-color: var(--accent-dk);
+}
+
+/* Section headings — sentence case, quiet, with a rule */
+.page__content h2,
+.page__content h3 {
+  margin-top: 2.2em;
+  margin-bottom: 0.9em;
+  padding-bottom: 0.4em;
+  font-size: 1.12em;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+}
+
+.page__content h2:first-child,
+.page__content h3:first-child {
+  margin-top: 0;
+}
+
+/* Page titles stay in the front matter (browser tab, search results) but are
+   not shown on the page — each page opens on its own section headings. */
+.page__title {
+  display: none;
+}
+
+.page__title {
+  font-size: 1.9em;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.9em;
+}
+
+/* --------------------------------------------------------------------------
+   Home page
+   -------------------------------------------------------------------------- */
+.home-figure {
+  margin: 0 0 2.4em;
+}
+
+.home-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+
+/* All three paragraphs read as one block — same size, same colour — and run
+   the full width of the picture above them. */
+.home-bio p {
+  font-size: 1em;
+  line-height: 1.62;
+  color: var(--ink-soft);
+  max-width: none;
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.6em;
+  margin: 1.9em 0 0;
+  padding: 0;
+  list-style: none;
+  max-width: none;
+}
+
+.home-links li {
+  margin: 0;
+  max-width: none;
+}
+
+/* Plain text links, not buttons. */
+.page__content .home-links a {
+  display: inline-block;
+  font-size: 0.95em;
+  color: var(--accent);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid rgba(143, 45, 33, 0.25);
+  border-radius: 0;
+  padding: 0 0 1px;
+}
+
+.page__content .home-links a:hover {
+  color: var(--accent-dk);
+  border-bottom-color: var(--accent-dk);
+}
+
+/* --------------------------------------------------------------------------
+   Publications — numbered list, title carries the link
+   -------------------------------------------------------------------------- */
+.page__content ol.pubs {
+  margin: 0 0 1.5em;
+  padding-left: 1.7em;
+  list-style: decimal;
+}
+
+.page__content ol.pubs > li {
+  max-width: var(--measure);
+  margin-bottom: 1.15em;
+  padding-left: 0.3em;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.page__content ol.pubs > li::marker {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The title is the link — colour only, no underline. */
+.page__content ol.pubs a.pub-title {
+  color: var(--accent);
+  border-bottom: none;
+  text-decoration: none;
+}
+
+.page__content ol.pubs a.pub-title:hover {
+  color: var(--accent-dk);
+  border-bottom: none;
+  text-decoration: none;
+}
+
+/* Unlinked titles (nothing to point at yet) stay black */
+.pubs span.pub-title {
+  color: var(--ink);
+  border-bottom: none;
+}
+
+.pubs .pub-venue {
+  font-weight: 700;
+  font-style: italic;
+  color: var(--ink);
+}
+
+.pubs .pub-status {
+  font-style: italic;
+}
+
+.pubs .pub-authors {
+  color: var(--ink-soft);
+}
+
+/* Collapsible abstracts — no JavaScript */
+.pubs details {
+  margin-top: 0.4em;
+}
+
+.pubs details summary {
+  font-size: 0.86em;
+  color: var(--muted);
+  cursor: pointer;
+  list-style: none;
+  display: inline-block;
+  border-bottom: 1px solid var(--rule);
+}
+
+.pubs details summary::-webkit-details-marker {
+  display: none;
+}
+
+.pubs details summary:before {
+  content: "+ ";
+}
+
+.pubs details[open] summary:before {
+  content: "–";
+}
+
+.pubs details[open] summary {
+  margin-bottom: 0.6em;
+}
+
+.pubs details summary:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.pubs details p {
+  font-size: 0.94em;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0;
+  padding: 0.85em 1em;
+  background: #f6f3ee;
+  max-width: none;
+}
+
+/* --------------------------------------------------------------------------
+   Teaching
+   -------------------------------------------------------------------------- */
+.course {
+  max-width: var(--measure);
+  margin-bottom: 1em;
+}
+
+.course .course-title {
+  display: block;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+.course .course-meta {
+  font-size: 0.88em;
+  color: var(--muted);
+  margin: 0.1em 0 0;
+  max-width: none;
+}
+
+/* --------------------------------------------------------------------------
+   Contact
+   -------------------------------------------------------------------------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 2.2em;
+  max-width: var(--measure);
+}
+
+.contact-grid h3 {
+  margin-top: 0;
+  margin-bottom: 0.5em;
+  padding-bottom: 0;
+  border-bottom: none;
+  font-size: 1em;
+}
+
+.contact-grid address {
+  font-style: normal;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.page__footer {
+  margin-top: 4em;
+  background: transparent;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+}
+
+.page__footer footer {
+  max-width: 62rem;
+  padding-top: 1.5em;
+  padding-bottom: 2.2em;
+}
+
+.page__footer a {
+  color: var(--muted);
+}
+
+.page__footer a:hover {
+  color: var(--accent);
+}
+
+.page__footer-copyright {
+  font-size: 0.8em;
+}
+
+/* --------------------------------------------------------------------------
+   Small screens
+   -------------------------------------------------------------------------- */
+@media (max-width: 47em) {
+  html {
+    font-size: 16px;
+  }
+  #main {
+    margin-top: 1.8em;
+  }
+  .home-figure {
+    margin-bottom: 1.8em;
+  }
+}
+/* --------------------------------------------------------------------------
+   Portfolio: white, wide margins, the image carries the page.
+   -------------------------------------------------------------------------- */
+body {
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0.005em;
+}
+
+/* Nav: small, quiet, no rule beneath it. */
+.masthead {
+  border-bottom: none;
+}
+
+.masthead__inner-wrap {
+  max-width: 64rem;
+  padding-top: 2.6em;
+  padding-bottom: 2.6em;
+}
+
+.greedy-nav a {
+  font-size: 0.86em;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  color: var(--muted);
+  border-bottom: 1px solid transparent;
+}
+
+.greedy-nav a:hover {
+  color: var(--ink);
+}
+
+.greedy-nav .visible-links li a.active,
+.greedy-nav .visible-links li a[aria-current=page] {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+#main {
+  max-width: 64rem;
+  margin-top: 0;
+}
+
+/* The picture, given room. */
+.home-figure {
+  margin: 0 0 5em;
+}
+
+.home-figure img {
+  border: none;
+}
+
+/* Text runs the full width of the picture above it. */
+.home-bio {
+  max-width: none;
+}
+
+.home-bio p {
+  max-width: none;
+  font-size: 1.02em;
+  line-height: 1.8;
+  color: var(--ink-soft);
+  margin-bottom: 1.7em;
+}
+
+.home-links {
+  gap: 0 2.2em;
+  margin-top: 3.2em;
+}
+
+.page__content .home-links a {
+  font-size: 0.86em;
+  letter-spacing: 0.06em;
+  text-transform: none;
+  color: var(--muted);
+  border-bottom: 1px solid transparent;
+  padding: 0 0 3px;
+}
+
+.page__content .home-links a:hover {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+/* Research: headings become quiet labels, no rules, generous air. */
+.page__content h2,
+.page__content h3 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-top: 4.2em;
+  margin-bottom: 1.6em;
+  font-size: 0.88em;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: none;
+  color: #565656; /* darker grey than the old --muted #8d8d8d */
+}
+
+.page__content h2:first-child, .page__content h3:first-child {
+  margin-top: 0;
+}
+
+.page__content ol.pubs > li {
+  margin-bottom: 2.1em;
+  line-height: 1.75;
+}
+
+.page__content ol.pubs > li::marker {
+  color: #c9c9c9;
+}
+
+.page__content ol.pubs a.pub-title {
+  color: var(--ink);
+}
+
+.page__content ol.pubs a.pub-title:hover {
+  color: #000;
+  border-bottom: 1px solid #000;
+}
+
+.pubs .pub-venue {
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* Co-authors: clearly grey, but dark enough to read comfortably. */
+.pubs .pub-authors {
+  color: #4f4f4f;
+}
+
+.pubs details summary {
+  border-bottom: none;
+  letter-spacing: 0.05em;
+  font-size: 0.8em;
+}
+
+.pubs details summary:hover {
+  color: var(--ink);
+}
+
+.pubs details p {
+  background: #fafafa;
+}
+
+.page__footer {
+  border-top: none;
+  margin-top: 7em;
+}
+
+.page__footer footer {
+  max-width: 64rem;
+  padding-bottom: 4em;
+}
+
+@media (max-width: 47em) {
+  .masthead__inner-wrap {
+    padding-top: 1.6em;
+    padding-bottom: 1.6em;
+  }
+  .home-figure {
+    margin-bottom: 3em;
+  }
+  .page__content h2, .page__content h3 {
+    margin-top: 3em;
+  }
+}
+/* --------------------------------------------------------------------------
+   Links: black at rest, brick red on interaction.
+   A restraint choice — nothing is coloured until someone reaches for it.
+   :focus-visible is included so keyboard users get the same cue as the mouse,
+   and :active so a tap on a phone flashes the colour too.
+   -------------------------------------------------------------------------- */
+:root {
+  --link-hot: #a3382b;
+}
+
+.page__content ol.pubs a.pub-title {
+  color: var(--ink);
+}
+
+/* Home page links: same pattern as the publication titles — dark at rest,
+   brick red on interaction, rather than the quiet grey they were. */
+.page__content .home-links a {
+  color: var(--ink-soft);
+}
+
+/* Credit line under the picture. */
+.home-credit {
+  font-size: 0.78em;
+  font-style: italic;
+  line-height: 1.5;
+  color: #9b9b9b;
+  margin-top: 0.9em;
+  max-width: var(--measure);
+}
+
+/* Colour only — the theme adds an underline on hover, which we don't want. */
+.page__content ol.pubs a.pub-title:hover,
+.page__content ol.pubs a.pub-title:focus-visible,
+.page__content ol.pubs a.pub-title:active {
+  color: var(--link-hot);
+  text-decoration: none;
+  border-bottom: none;
+}
+
+/* One line, not two. The theme adds text-decoration: underline on hover; we
+   draw our own border-bottom, so the theme's underline is switched off
+   everywhere or you get a double rule. */
+.page__content a,
+.page__content a:hover,
+.page__content a:focus-visible,
+.page__content a:active {
+  text-decoration: none;
+}
+
+.page__content a:hover,
+.page__content a:focus-visible,
+.page__content a:active {
+  color: var(--link-hot);
+  border-bottom-color: var(--link-hot);
+}
+
+.page__content .home-links a,
+.page__content .home-links a:hover,
+.page__content .home-links a:focus-visible,
+.page__content .home-links a:active {
+  text-decoration: none;
+}
+
+.page__content .home-links a:hover,
+.page__content .home-links a:focus-visible,
+.page__content .home-links a:active {
+  color: var(--link-hot);
+  border-bottom-color: var(--link-hot);
+}
+
+.greedy-nav a:hover,
+.greedy-nav a:focus-visible {
+  color: var(--link-hot);
+}
+
+.greedy-nav .visible-links li a.active,
+.greedy-nav .visible-links li a[aria-current=page] {
+  border-bottom-color: var(--link-hot);
+}
+
+.pubs details summary:hover,
+.pubs details summary:focus-visible {
+  color: var(--link-hot);
+  border-bottom-color: var(--link-hot);
+}
+
+/* Section headings: same grey, a touch more weight so they read as definite. */
+.page__content h2,
+.page__content h3 {
+  font-weight: 600;
+}
+
+/* Linked article titles: brick red at rest, darker on interaction. */
+.page__content ol.pubs a.pub-title { color: #a3382b; }
+
+.page__content ol.pubs a.pub-title:hover,
+.page__content ol.pubs a.pub-title:focus-visible,
+.page__content ol.pubs a.pub-title:active { color: #832b20; }
+
+/* Abstract toggle: larger, darker, with a visible underline so it reads
+   as something you can click. */
+.pubs details summary {
+  font-size: 0.88em;
+  font-weight: 500;
+  color: #565656;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.pubs details summary:hover,
+.pubs details summary:focus-visible {
+  color: #a3382b;
+  border-bottom-color: #a3382b;
+}
+/* No numbering on the publication lists — and no list indent, so all four
+   sections line up on the same left edge. */
+.page__content ol.pubs {
+  list-style: none;
+  padding-left: 0;
+}
+
+.page__content ol.pubs > li {
+  padding-left: 0;
+}
+
+/* Prose links: rest underline in the current red (#a3382b), not the old brick. */
+.page__content a {
+  border-bottom-color: rgba(163, 56, 43, 0.35);
+}
+
+/* Bio links: brick red at rest, no underline - same treatment as the
+   article titles, rather than the dark-ink-plus-underline prose style. */
+.page__content .home-bio a {
+  color: #a3382b;
+  border-bottom: none;
+  text-decoration: none;
+}
+
+.page__content .home-bio a:hover,
+.page__content .home-bio a:focus-visible,
+.page__content .home-bio a:active {
+  color: #832b20;
+  border-bottom: none;
+  text-decoration: none;
+}
+
+/* Homepage intro: portrait to the left of the bio. The figure stays last in
+   the markup so the text comes first on phones; order:-1 moves it left on
+   wider screens, where its left edge lines up with the Cajal band above. */
+.home-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 2.6rem;
+}
+
+.home-intro .home-bio {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.home-portrait {
+  flex: 0 0 220px;
+  order: -1;
+  margin: 0.4rem 0 0 0;
+}
+
+.home-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 42em) {
+  .home-intro { display: block; }
+  .home-portrait {
+    flex: none;
+    max-width: 170px;
+    margin: 0 0 1.8rem 0;
+  }
+}
+
+/* Site name in the masthead: lighter and tracked out, so it reads as a
+   wordmark rather than a bold default. The wide letter-spacing echoes the
+   nav links beside it, at a larger size so the name still leads.
+   Both selectors are here because the theme nests .site-title inside
+   .greedy-nav, where the nav link rules would otherwise claim it. */
+.masthead .greedy-nav .site-title,
+.masthead .site-title {
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 1.18em;
+  letter-spacing: 0.17em;
+  text-transform: none;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: none;
+}
+
+/* Home page links: set off from the bio by a hairline rule, and red at rest
+   like the bio links and article titles, so the row reads as a deliberate
+   "where to find me" block rather than three stray words. */
+.home-links {
+  border-top: 1px solid var(--rule);
+  padding-top: 1.5em;
+  margin-top: 3.2em;
+  gap: 0 2.6em;
+}
+
+.page__content .home-links a {
+  font-size: 0.95em;
+  color: #a3382b;
+  border-bottom: none;
+}
+
+.page__content .home-links a:hover,
+.page__content .home-links a:focus-visible,
+.page__content .home-links a:active {
+  color: #832b20;
+  border-bottom: none;
+  text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+   Phone corrections
+   -------------------------------------------------------------------------- */
+
+/* The tracked-out name is too wide at phone size: it wraps onto two lines,
+   and it crowds the nav links. Scale it back below 47em and keep it on one
+   line; the wide version only needs to work where there is room for it. */
+@media (max-width: 47em) {
+  .masthead .greedy-nav .site-title,
+  .masthead .site-title {
+    font-size: 1em;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+  }
+}
+
+/* Stacked layout: put the portrait above the bio rather than after it. Left
+   as-is it lands between the last paragraph and the links row, at the bottom
+   of a long scroll, where it reads as an afterthought. */
+@media (max-width: 42em) {
+  .home-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .home-portrait {
+    order: -1;
+    flex: none;
+    max-width: 160px;
+    margin: 0 0 2rem 0;
+  }
+}
+
+/* Phones: keep the desktop arrangement rather than stacking. The portrait
+   floats left at a size that still leaves a readable line beside it, and the
+   text closes under it once the float ends. This supersedes the stacked
+   rules above; the figure now comes first in the markup, which is what lets
+   the float work. */
+@media (max-width: 42em) {
+  .home-intro {
+    display: block;
+  }
+  .home-portrait {
+    float: left;
+    order: 0;
+    flex: none;
+    width: 130px;
+    max-width: 130px;
+    margin: 0.35rem 1.1rem 0.7rem 0;
+  }
+  .home-links {
+    clear: both;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Site name in the masthead
+   academicpages ships a masthead with no site name at all — only the nav,
+   with "Home" bolded as its first item. The name is added in
+   _includes/masthead.html as a sibling of the nav rather than inside it: the
+   greedy-nav script measures its own box to decide which links to collapse
+   into the overflow menu, and it knows nothing about a title, so a title
+   placed inside it would not be counted and the links would run into it.
+   -------------------------------------------------------------------------- */
+.masthead__inner-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+/* The theme's clearfix pseudo-elements would otherwise become flex items. */
+.masthead__inner-wrap::after,
+.masthead__inner-wrap:after {
+  display: none;
+}
+
+.masthead__menu {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.masthead .site-title {
+  flex: 0 0 auto;
+  font-family: inherit;
+  font-size: 1.18em;
+  font-weight: 400;
+  letter-spacing: 0.17em;
+  line-height: 1.2;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: none;
+  white-space: nowrap;
+}
+
+.masthead .site-title:hover,
+.masthead .site-title:focus-visible {
+  color: var(--link-hot);
+  border-bottom: none;
+}
+
+/* Phones: the name and three links do not fit on one line at any size worth
+   reading — 360px still overflows with the name shrunk to 0.85em — so stack
+   them rather than squeezing. Measured down to 320px with room to spare. */
+@media (max-width: 47em) {
+  .masthead__inner-wrap {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7rem;
+  }
+  .masthead .site-title {
+    font-size: 1.05em;
+    letter-spacing: 0.12em;
+  }
+  .greedy-nav .visible-links li:first-child a {
+    margin-left: 0;
+  }
+}
+
+
+/* --------------------------------------------------------------------------
+   Masthead corrections
+   The nav is laid out by the theme's greedy-nav script, which decides how
+   many links fit by measuring its own box. Flexing the menu down to its
+   content left that box at the theme's `.greedy-nav { min-width: 250px }`,
+   so the script concluded only two links fit and folded Contact away behind
+   the overflow button. Letting the menu take the remaining width gives the
+   script the real space; the links are pushed right with an auto margin
+   instead of by shrinking their container.
+   -------------------------------------------------------------------------- */
+.masthead__menu {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.greedy-nav .visible-links {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+/* Stacked masthead: the links sit under the name, so they align left with
+   it rather than being pushed to the right edge. */
+@media (max-width: 47em) {
+  .greedy-nav .visible-links {
+    margin-left: 0;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Home page: the Cajal plate beside the text
+   The plate is portrait-shaped, so it sits next to the type rather than above
+   it. One object, one column of text, nothing else — which is the whole
+   reason the arrangement works, and why the headshot moved to /about.
+   -------------------------------------------------------------------------- */
+.plate-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 4rem;
+}
+
+.plate {
+  flex: 0 0 400px;
+  margin: 0;
+}
+
+.plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: none;
+}
+
+.lede {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 34rem;
+}
+
+.page__content .lede p {
+  font-size: 1.05em;
+  line-height: 1.78;
+  color: var(--ink-soft);
+  max-width: none;
+  margin: 0 0 1.3em;
+}
+
+.page__content .lede a {
+  color: #a3382b;
+  border-bottom: none;
+  text-decoration: none;
+}
+
+.page__content .lede a:hover,
+.page__content .lede a:focus-visible,
+.page__content .lede a:active {
+  color: #832b20;
+  border-bottom: none;
+}
+
+.page__content a.more {
+  display: inline-block;
+  margin-top: 0.4em;
+  font-size: 0.86em;
+  letter-spacing: 0.05em;
+}
+
+/* The plate's file is 680px wide, so it stays sharp at 400 and below. Rather
+   than let it dominate a phone, it stacks above the text at a size that still
+   leaves the page feeling composed. */
+@media (max-width: 47em) {
+  .plate-row {
+    display: block;
+  }
+  .plate {
+    width: 62%;
+    max-width: 260px;
+    margin: 0 0 2.2rem 0;
+  }
+  .lede {
+    max-width: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Home page: the neuron field
+   The canvas is drawn by assets/js/neuron.js. It fills a band across the top
+   of the home page, edge to edge, with the masthead floating over it.
+   -------------------------------------------------------------------------- */
+body {
+  overflow-x: clip;            /* the hero is 100vw; this stops a sideways scrollbar */
+}
+
+/* Only on the page that has the hero: the masthead sits over the field rather
+   than above it. Research, Teaching and Contact keep the normal masthead. */
+body:has(.home-hero) .masthead {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  background: transparent;
+  border-bottom: none;
+}
+
+body:has(.home-hero) #main {
+  margin-top: 0;
+}
+
+.home-hero {
+  position: relative;
+  left: 50%;
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: -50vw;
+  margin-bottom: 3.4rem;
+  height: 73svh;
+  min-height: 420px;
+  max-height: 800px;
+  background: #ffffff;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.home-hero canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* A hairline rather than the word "scroll", drifting down on a slow loop. */
+.home-scroll {
+  position: absolute;
+  bottom: 2.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  width: 1px;
+  height: 42px;
+  overflow: hidden;
+  text-indent: -9999px;
+  border-bottom: none;
+}
+
+.home-scroll span {
+  display: block;
+  width: 1px;
+  height: 42px;
+  background: linear-gradient(rgba(19, 19, 19, 0), rgba(19, 19, 19, 0.32));
+  animation: home-drift 2.8s ease-in-out infinite;
+}
+
+@keyframes home-drift {
+  0%        { transform: translateY(-100%); }
+  60%, 100% { transform: translateY(100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-scroll span { animation: none; }
+}
+
+/* Nav: larger and darker than it was, so it holds its own over the field. */
+.greedy-nav a {
+  font-size: 0.96em;
+  color: #2f2f2f;
+}
+
+@media (max-width: 47em) {
+  .home-hero {
+    height: 62svh;
+    min-height: 340px;
+    margin-bottom: 2.4rem;
+  }
+}
+
+/* On the home page the field runs edge to edge, so the masthead should too —
+   otherwise the name floats in the middle of a wide screen while the drawing
+   behind it reaches the corners. Inner pages keep the centred wrapper, which
+   is what aligns their nav with the body text. */
+body:has(.home-hero) .masthead__inner-wrap {
+  max-width: none;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+@media (max-width: 47em) {
+  body:has(.home-hero) .masthead__inner-wrap {
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+  }
+}
+
+/* Phones: the stacked masthead is a column flex container, so its children
+   shrink to their content — which left the nav box at the theme's
+   `.greedy-nav { min-width: 250px }`. The theme's script sizes the menu by
+   measuring that box, decided only two links fitted, and pushed Contact into
+   the overflow button. Give the nav the full width and all three fit. */
+@media (max-width: 47em) {
+  .masthead__inner-wrap {
+    align-items: stretch;
+  }
+  .masthead__menu {
+    width: 100%;
+  }
+  .greedy-nav {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Publication entries
+   The only weighted thing in an entry was the journal name, at 500. Levelled
+   to 400 so nothing in the line is heavier than anything else; the venue is
+   still marked by its italic. Co-authors move to their own line, which is
+   what keeps a long author list from running on after the venue.
+   -------------------------------------------------------------------------- */
+.pubs .pub-venue {
+  font-weight: 400;
+}
+
+.pubs .pub-authors {
+  display: block;
+  margin-top: 0.15em;
+}
+
+/* Nothing inside a publication entry carries weight, including the <strong>
+   still wrapping the book-project tag. Scoped to .pubs so emphasis elsewhere
+   on the site is untouched. */
+.pubs strong,
+.pubs b {
+  font-weight: 400;
+}
