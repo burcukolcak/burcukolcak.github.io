@@ -12,7 +12,7 @@
   --rule-soft: #f2f2f2;
   --accent: #131313;
   --accent-dk: #000000;
-  --paper: #fdfcfb;
+  --paper: #ffffff;
   --measure: 46rem;
 }
 
@@ -1063,7 +1063,7 @@ body:has(.home-hero) #main {
   height: 73svh;
   min-height: 420px;
   max-height: 800px;
-  background: #fdfcfb;
+  background: #ffffff;
   overflow: hidden;
   touch-action: pan-y;
 }
@@ -1154,4 +1154,28 @@ body:has(.home-hero) .masthead__inner-wrap {
     width: 100%;
     min-width: 0;
   }
+}
+
+/* --------------------------------------------------------------------------
+   Publication entries
+   The only weighted thing in an entry was the journal name, at 500. Levelled
+   to 400 so nothing in the line is heavier than anything else; the venue is
+   still marked by its italic. Co-authors move to their own line, which is
+   what keeps a long author list from running on after the venue.
+   -------------------------------------------------------------------------- */
+.pubs .pub-venue {
+  font-weight: 400;
+}
+
+.pubs .pub-authors {
+  display: block;
+  margin-top: 0.15em;
+}
+
+/* Nothing inside a publication entry carries weight, including the <strong>
+   still wrapping the book-project tag. Scoped to .pubs so emphasis elsewhere
+   on the site is untouched. */
+.pubs strong,
+.pubs b {
+  font-weight: 400;
 }
