@@ -18,7 +18,7 @@ I am a Postdoctoral Researcher at the <a href="https://csdp.princeton.edu/" targ
 
 My research centers on understanding the role of group identities in shaping citizens’ political attitudes and behaviors in diverse and diversifying societies, drawing on political behavior, social psychology, and behavioral economics. I study when and how group identities, particularly those organized around race, ethnicity, and immigration, shape the boundaries of democratic inclusion, focusing on citizens’ commitments to democratic principles and perceptions of democracy, political judgment and decision-making, and intergroup relations. I primarily use survey and experimental methods, along with quantitative text analysis, geospatial analysis, and qualitative research. My work has been published or is forthcoming in the <em>American Political Science Review</em>, <em>Perspectives on Politics</em>, and <em>Journal of Conflict Resolution</em>, among others.
 
-Prior to my Ph.D., I completed master's degrees in Political Theory at the London School of Economics and in Philosophy at Middle East Technical University.
+Prior to my Ph.D., I completed master's degrees in Political Theory at the London School of Economics and Political Science and in Philosophy at Middle East Technical University.
 
 You can contact me at <a href="mailto:bkolcak@princeton.edu">bkolcak@princeton.edu</a>.
 
