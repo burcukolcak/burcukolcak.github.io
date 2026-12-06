@@ -1179,3 +1179,78 @@ body:has(.home-hero) .masthead__inner-wrap {
 .pubs b {
   font-weight: 400;
 }
+
+/* --------------------------------------------------------------------------
+   Contact page portrait
+   The photograph sits on the left, on the same margin as the site name above
+   it, so the page keeps a single edge instead of floating a block out to the
+   right. The address columns are capped rather than stretched, so the three
+   elements read as one group on the left half of the page.
+   -------------------------------------------------------------------------- */
+.contact-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+}
+
+.contact-wrap .contact-grid {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 34rem;
+}
+
+.contact-portrait {
+  flex: 0 0 210px;
+  margin: 0.2rem 0 0 0;
+}
+
+.contact-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+@media (max-width: 42em) {
+  .contact-wrap {
+    display: block;
+  }
+  .contact-portrait {
+    max-width: 150px;
+    margin: 0 0 2rem 0;
+  }
+}
+
+/* The email is the only link on the Contact page and the reason most people
+   open it. Everywhere else on the site a link is brick red; here it was near
+   black with a red hairline, which made the one thing worth clicking the
+   quietest thing on the page. */
+.contact-grid a {
+  color: var(--link-hot);
+  border-bottom-color: rgba(163, 56, 43, 0.3);
+}
+
+.contact-grid a:hover,
+.contact-grid a:focus-visible {
+  color: #832b20;
+  border-bottom-color: #832b20;
+}
+
+/* The two address columns were sized as equal fractions of whatever width was
+   left, which pushed Office far to the right and opened a gap the page could
+   not justify. Sizing them to their content keeps the portrait, the email and
+   the address reading as one group against the left margin. */
+.contact-wrap .contact-grid {
+  flex: 0 1 auto;
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 3.4rem;
+  max-width: none;
+}
+
+@media (max-width: 42em) {
+  .contact-wrap .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
