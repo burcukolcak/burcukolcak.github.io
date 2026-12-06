@@ -88,12 +88,16 @@ author_profile: false
 </p>
 
 <p>
-  <span class="pub-title">Framing Minority Political Empowerment: Threat, Coalition-Building, and Democratic Inclusion. <em>(Draft available upon request).</em></span>
+  <span class="pub-title">An Iterative Conjoint Framework for Studying Political Judgment. </span>
+  <span class="pub-authors">(with Ismail K. White). <em>(Draft available upon request).</em></span>
 </p>
 
 <p>
-  <span class="pub-title">An Iterative Conjoint Framework for Studying Political Judgment. </span>
-  <span class="pub-authors">(with Ismail K. White). <em>(Draft available upon request).</em></span>
+  <span class="pub-title">The Dynamics of Democratic Judgment: Identity, Information, and the Boundaries of Democracy.</span>
+</p>
+
+<p>
+  <span class="pub-title">Framing Minority Political Empowerment: Threat, Coalition-Building, and Democratic Inclusion. <em>(Draft available upon request).</em></span>
 </p>
 
 <p>
@@ -112,14 +116,8 @@ author_profile: false
 </p>
 
 <p>
-  <span class="pub-title">The Dynamics of Democratic Judgment: Identity, Information, and the Boundaries of Democracy.</span>
-</p>
-
-<p>
   <span class="pub-title">From Constraint to Capture: Authoritarian Escalation against Democratic Enclaves.</span>
 </p>
-
-
 
 <p>
   <span class="pub-title">Lost in Translation: Racial Identity and Perceptions of Democracy Abroad.</span>
