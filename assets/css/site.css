@@ -1254,3 +1254,16 @@ body:has(.home-hero) .masthead__inner-wrap {
     gap: 2rem;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Section headings
+   They were #565656 at 0.88em — smaller and paler than the publication titles
+   beneath them, so they read as captions rather than as the structure of the
+   page. #565656 was also a one-off value matching nothing else in the palette.
+   --ink-soft is dark enough to lead its section while leaving --ink to the
+   titles, which should stay the darkest thing on the page.
+   -------------------------------------------------------------------------- */
+.page__content h2,
+.page__content h3 {
+  color: var(--ink-soft);
+}
