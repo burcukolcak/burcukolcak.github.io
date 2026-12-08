@@ -117,8 +117,6 @@ author_profile: false
 
 <p> <span class="pub-title">Multiracial Democracy in America? Conceptions of Democracy and Support for Anti-Democratic Attitudes.</span> <span class="pub-authors">(with LaFleur Stephens-Dougan and Ismail K. White).</span></p>
 
-<p> <span class="pub-title">Symbolic Support without Material Sacrifice: Racial Liberalism and the Limits of Costly Political Engagement.</span> <span class="pub-authors">(with LaFleur Stephens-Dougan).</span></p>
-
 <p>
   <span class="pub-title">From Constraint to Capture: Authoritarian Escalation against Democratic Enclaves.</span>
 </p>
