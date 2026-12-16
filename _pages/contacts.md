@@ -6,9 +6,6 @@ author_profile: false
 ---
 
 <div class="contact-wrap" markdown="0">
-  <figure class="contact-portrait">
-    <img src="/images/burcu.jpg" alt="Burcu Kolcak">
-  </figure>
   <div class="contact-grid">
     <div>
       <h3>Email</h3>

@@ -1267,3 +1267,12 @@ body:has(.home-hero) .masthead__inner-wrap {
 .page__content h3 {
   color: var(--ink-soft);
 }
+
+/* --------------------------------------------------------------------------
+   Home page portrait
+   Round, to match the softness of the drawing above it; a square photo beside
+   a line-drawn hero reads as a pasted-in rectangle.
+   -------------------------------------------------------------------------- */
+.home-portrait img {
+  border-radius: 50%;
+}
