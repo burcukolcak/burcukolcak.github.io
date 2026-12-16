@@ -1060,9 +1060,9 @@ body:has(.home-hero) #main {
   max-width: 100vw;
   margin-left: -50vw;
   margin-bottom: 3.4rem;
-  height: 73svh;
+  height: 80svh;
   min-height: 420px;
-  max-height: 800px;
+  max-height: 900px;
   background: #ffffff;
   overflow: hidden;
   touch-action: pan-y;
@@ -1275,4 +1275,27 @@ body:has(.home-hero) .masthead__inner-wrap {
    -------------------------------------------------------------------------- */
 .home-portrait img {
   border-radius: 50%;
+}
+
+/* --------------------------------------------------------------------------
+   Home page: content on the same left edge as the name
+   The masthead on the home page runs the full width with the name 2rem from
+   the window edge, but the content column below it was capped at the theme's
+   1152px and centred. On any window wider than that the portrait drifted
+   inward and lined up with nothing. Here the column starts on the name's
+   edge instead. The intro keeps its previous width, because the bio already
+   runs at about 100 characters a line, the upper end of comfortable reading.
+   -------------------------------------------------------------------------- */
+@media (min-width: 48em) {
+  body:has(.home-hero) #main {
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+  body:has(.home-hero) .home-intro,
+  body:has(.home-hero) .home-links {
+    max-width: 1116px;
+  }
 }
