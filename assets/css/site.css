@@ -1224,16 +1224,18 @@ body:has(.home-hero) .masthead__inner-wrap {
 /* The email is the only link on the Contact page and the reason most people
    open it. Everywhere else on the site a link is brick red; here it was near
    black with a red hairline, which made the one thing worth clicking the
-   quietest thing on the page. */
-.contact-grid a {
+   quietest thing on the page. Colour alone marks it; no underline. */
+.contact-grid a,
+.contact-grid a:hover,
+.contact-grid a:focus-visible {
   color: var(--link-hot);
-  border-bottom-color: rgba(163, 56, 43, 0.3);
+  border-bottom: none;
+  text-decoration: none;
 }
 
 .contact-grid a:hover,
 .contact-grid a:focus-visible {
   color: #832b20;
-  border-bottom-color: #832b20;
 }
 
 /* The two address columns were sized as equal fractions of whatever width was
@@ -1283,8 +1285,8 @@ body:has(.home-hero) .masthead__inner-wrap {
    the window edge, but the content column below it was capped at the theme's
    1152px and centred. On any window wider than that the portrait drifted
    inward and lined up with nothing. Here the column starts on the name's
-   edge instead. The intro keeps its previous width, because the bio already
-   runs at about 100 characters a line, the upper end of comfortable reading.
+   edge instead, and runs wide enough that the right side of a large screen
+   is not left empty, with the portrait enlarged to keep the two in proportion.
    -------------------------------------------------------------------------- */
 @media (min-width: 48em) {
   body:has(.home-hero) #main {
@@ -1296,6 +1298,40 @@ body:has(.home-hero) .masthead__inner-wrap {
   }
   body:has(.home-hero) .home-intro,
   body:has(.home-hero) .home-links {
-    max-width: 1116px;
+    max-width: 1300px;
+  }
+  .home-portrait {
+    flex: 0 0 260px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Home hero fills the first screen on larger windows
+   At any height in between, the top of the portrait was cut off by the bottom
+   of the window, which made the opening screen look unfinished. Filled
+   completely, the drawing is the whole first view and the scroll line below
+   it points to the rest. Phones keep their shorter field.
+   -------------------------------------------------------------------------- */
+@media (min-width: 48em) {
+  .home-hero {
+    height: 100svh;
+    max-height: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Phones: smaller portrait, tighter lines
+   At 130px the portrait left a narrow strip beside it, so the opening
+   sentence broke into three- and four-word lines. Line spacing set for wide
+   screens also stretched the bio over a long scroll on a phone.
+   -------------------------------------------------------------------------- */
+@media (max-width: 42em) {
+  .home-portrait {
+    width: 100px;
+    max-width: 100px;
+    margin: 0.3rem 1rem 0.5rem 0;
+  }
+  .home-bio p {
+    line-height: 1.65;
   }
 }
