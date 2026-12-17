@@ -1320,16 +1320,20 @@ body:has(.home-hero) .masthead__inner-wrap {
 }
 
 /* --------------------------------------------------------------------------
-   Phones: smaller portrait, tighter lines
-   At 130px the portrait left a narrow strip beside it, so the opening
-   sentence broke into three- and four-word lines. Line spacing set for wide
+   Phones: portrait and text in proportion
+   Text on every page is set a touch smaller on phones, so a 120px portrait
+   sits in proportion to the bio without leaving too narrow a strip beside it,
+   and the pages stay consistent with one another. Line spacing set for wide
    screens also stretched the bio over a long scroll on a phone.
    -------------------------------------------------------------------------- */
 @media (max-width: 42em) {
   .home-portrait {
-    width: 100px;
-    max-width: 100px;
+    width: 120px;
+    max-width: 120px;
     margin: 0.3rem 1rem 0.5rem 0;
+  }
+  .page__content {
+    font-size: 0.95em;
   }
   .home-bio p {
     line-height: 1.65;
